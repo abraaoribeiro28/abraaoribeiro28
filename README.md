@@ -1,7 +1,7 @@
 # 👋 Olá, eu sou Abraão Ribeiro
 
 Desenvolvedor **Full Stack** e apaixonado por criar soluções que realmente fazem a diferença 🚀  
-Focado em **Laravel Frameword** e tecnologias modernas para a web.
+Focado em **Laravel Framework** e tecnologias modernas para a web.
 
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
@@ -18,7 +18,7 @@ Focado em **Laravel Frameword** e tecnologias modernas para a web.
 
 - 🎯 Atualmente trabalho em **Datafy Solutions**
 - 🛠️ Foco em **desenvolvimento full stack**
-- 📚 Estudando atualmente: **Typescript**
+- 📚 Estudando atualmente: **Automação com N8N**
 - 💡 Curioso sobre **Automação de processos e AI**
 
 ## 📬 Contato
