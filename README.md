@@ -16,7 +16,7 @@ Focado em **Laravel Framework** e tecnologias modernas para a web.
 
 ## 🚀 Sobre mim
 
-- 🎯 Atualmente trabalho em **Datafy Solutions**
+- 🎯 Atualmente trabalho em **ADAC Softwares**
 - 🛠️ Foco em **desenvolvimento full stack**
 - 📚 Estudando atualmente: **Automação com N8N**
 - 💡 Curioso sobre **Automação de processos e AI**
@@ -25,7 +25,6 @@ Focado em **Laravel Framework** e tecnologias modernas para a web.
 
 - ✉️ **Email:** abraaobeiro@gmail.com
 - 💼 **LinkedIn:** [linkedin.com/in/abraao-ribeiro](https://www.linkedin.com/in/abraao-ribeiro/)
-- 🚀 **Instagram:** [instagram.com/abraao_ribeir0](https://www.instagram.com/abraao_ribeir0/)
 
 ---
 
