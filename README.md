@@ -9,10 +9,6 @@
 </p>
 
 <p align="center">
-  Atualmente desenvolvo soluções na <b>ADAC Softwares</b>.
-</p>
-
-<p align="center">
   <a href="https://www.linkedin.com/in/abraao-ribeiro/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge"></a>
   <a href="mailto:abraaobeiro@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-D9442A?style=for-the-badge"></a>
 </p>
