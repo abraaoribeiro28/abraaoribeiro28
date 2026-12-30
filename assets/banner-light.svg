@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" role="img" aria-labelledby="t d">
+  <title id="t">Abraão Ribeiro</title>
+  <desc id="d">Desenvolvedor Full Stack. Aplicações Web e Automação de Processos.</desc>
+  <style>
+    text { font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, Arial, sans-serif; }
+    .edge { fill: none; stroke: #B9C1CB; stroke-width: 2; }
+    .pulse { fill: none; stroke: #D9442A; stroke-width: 3; stroke-linecap: round;
+              stroke-dasharray: 14 200; stroke-dashoffset: 14; opacity: 0; animation: run 6s linear infinite; }
+    .p2 { animation-delay: 1s; }
+    .p3 { animation-delay: 2s; }
+    .node { fill: #FFFFFF; stroke: #B9C1CB; stroke-width: 2; }
+    .icon { fill: none; stroke: #333C47; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+    @keyframes run {
+      0% { stroke-dashoffset: 14; opacity: 1; }
+      17% { stroke-dashoffset: -100; opacity: 1; }
+      18%, 100% { stroke-dashoffset: -100; opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) { .pulse { animation: none; } }
+  </style>
+  <defs>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="1.3" fill="#D3D8DE"/>
+    </pattern>
+    <linearGradient id="fade" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0.45" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="0.75" stop-color="#fff" stop-opacity="1"/>
+    </linearGradient>
+    <mask id="m"><rect width="1280" height="320" fill="url(#fade)"/></mask>
+  </defs>
+
+  <rect x="1" y="1" width="1278" height="318" rx="16" fill="#F7F8FA" stroke="#D5DAE0" stroke-width="2"/>
+  <rect x="8" y="8" width="1264" height="304" fill="url(#dots)" mask="url(#m)"/>
+
+  <text x="72" y="152" font-size="72" font-weight="700" letter-spacing="-1.5" fill="#161B22">Abraão Ribeiro</text>
+  <text x="75" y="204" font-size="30" font-weight="600" fill="#D9442A">Desenvolvedor Full Stack</text>
+  <text x="75" y="244" font-size="25" fill="#55606C">Aplicações Web &amp; Automação de Processos</text>
+
+  <g>
+    <path class="edge" d="M782 160H848"/>
+    <path class="edge" d="M912 160C950 160 942 84 984 84"/>
+    <path class="edge" d="M912 160C950 160 942 236 984 236"/>
+    <path class="edge" d="M1048 84C1090 84 1082 160 1120 160"/>
+    <path class="edge" d="M1048 236C1090 236 1082 160 1120 160"/>
+    <path class="pulse" d="M782 160H848"/>
+    <path class="pulse p2" d="M912 160C950 160 942 84 984 84"/>
+    <path class="pulse p2" d="M912 160C950 160 942 236 984 236"/>
+    <path class="pulse p3" d="M1048 84C1090 84 1082 160 1120 160"/>
+    <path class="pulse p3" d="M1048 236C1090 236 1082 160 1120 160"/>
+  </g>
+
+  <g transform="translate(750 160)">
+    <rect class="node" x="-32" y="-32" width="64" height="64" rx="14"/>
+    <path class="icon" d="M3 -15L-10 3H0L-3 15L10 -3H0Z"/>
+  </g>
+  <g transform="translate(880 160)">
+    <rect class="node" x="-32" y="-32" width="64" height="64" rx="14"/>
+    <path class="icon" d="M-9 -9L-17 0L-9 9M9 -9L17 0L9 9M4 -13L-4 13"/>
+  </g>
+  <g transform="translate(1016 84)">
+    <rect class="node" x="-32" y="-32" width="64" height="64" rx="14"/>
+    <path class="icon" d="M-13 -10V10C-13 17 13 17 13 10V-10M-13 0C-13 7 13 7 13 0"/>
+    <ellipse class="icon" cx="0" cy="-10" rx="13" ry="5"/>
+  </g>
+  <g transform="translate(1016 236)">
+    <rect class="node" x="-32" y="-32" width="64" height="64" rx="14"/>
+    <path class="icon" d="M0 -16C2 -4 4 -2 16 0C4 2 2 4 0 16C-2 4 -4 2 -16 0C-4 -2 -2 -4 0 -16Z"/>
+  </g>
+  <g transform="translate(1152 160)">
+    <rect x="-32" y="-32" width="64" height="64" rx="14" fill="#D9442A"/>
+    <path d="M-12 1L-4 9L13 -9" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

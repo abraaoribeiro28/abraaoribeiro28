@@ -1,31 +1,39 @@
-# 👋 Olá, eu sou Abraão Ribeiro
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
+  <img alt="Abraão Ribeiro, Desenvolvedor Full Stack. Aplicações Web e Automação de Processos." src="./assets/banner-light.svg" width="100%">
+</picture>
 
-Desenvolvedor **Full Stack** e apaixonado por criar soluções que realmente fazem a diferença 🚀  
-Focado em **Laravel Framework** e tecnologias modernas para a web.
+<p align="center">
+  <br>
+  Transformo processos de negócio em software: aplicações web completas, integrações e automações que eliminam trabalho manual. Atuo em todas as etapas, do entendimento do problema à entrega em produção, e escolho a tecnologia de acordo com o que cada projeto exige.
+</p>
 
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![Livewire](https://img.shields.io/badge/Livewire-4E56A6?style=flat-square&logo=laravel&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwind-css&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=sqlite&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+<p align="center">
+  Atualmente desenvolvo soluções na <b>ADAC Softwares</b>.
+</p>
 
-## 🚀 Sobre mim
+<p align="center">
+  <a href="https://www.linkedin.com/in/abraao-ribeiro/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge"></a>
+  <a href="mailto:abraaobeiro@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-D9442A?style=for-the-badge"></a>
+</p>
 
-- 🎯 Atualmente trabalho em **ADAC Softwares**
-- 🛠️ Foco em **desenvolvimento full stack**
-- 📚 Estudando atualmente: **Automação com N8N**
-- 💡 Curioso sobre **Automação de processos e AI**
+## Stack
 
-## 📬 Contato
-
-- ✉️ **Email:** abraaobeiro@gmail.com
-- 💼 **LinkedIn:** [linkedin.com/in/abraao-ribeiro](https://www.linkedin.com/in/abraao-ribeiro/)
-
----
-
-_Fique à vontade para explorar meus repositórios e contribuir!_
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-back-end-dark.svg">
+    <img alt="Back-end: PHP, Laravel, TypeScript, Node.js, Python" src="./assets/stack-back-end-light.svg" width="408">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-bancos-de-dados-dark.svg">
+    <img alt="Bancos de dados: PostgreSQL, MySQL, SQL Server, MongoDB" src="./assets/stack-bancos-de-dados-light.svg" width="408">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-front-end-dark.svg">
+    <img alt="Front-end: JavaScript, React, Next.js, Vue.js, Livewire, Alpine.js, Tailwind CSS" src="./assets/stack-front-end-light.svg" width="408">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-infra-e-automacao-dark.svg">
+    <img alt="Infra e automação: Docker, Linux, Traefik, Redis, Jenkins, Git, Sentry, n8n, Agentes de IA" src="./assets/stack-infra-e-automacao-light.svg" width="408">
+  </picture>
+</p>
